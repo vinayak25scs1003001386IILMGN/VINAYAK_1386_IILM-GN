@@ -1,0 +1,6 @@
+torch
+transformers
+pypdf2
+ttkbootstrap
+tk
+# pip install -r requirements.txt
